@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Rəng sistemi */
+:root {
+  --primary: #1e3a8a;     /* əsas mavi */
+  --light: #f0f6ff;       /* açıq fon */
+  --dark: #0f172a;        /* tünd başlıq */
+  --muted: #6b7280;       /* boz mətn */
+}
+
+/* Body əsas stil */
+body {
+  background: #ffffff;
+  color: var(--dark);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Başlıqlar */
+h1, h2, h3, h4 {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* Linklər */
+a {
+  transition: all 0.3s ease;
+}
+
+/* Kart kölgəsi */
+.card {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border-radius: 16px;
+}
+
+/* Section arası boşluq balansı */
+section {
+  scroll-margin-top: 100px;
+}
